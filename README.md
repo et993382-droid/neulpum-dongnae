@@ -46,7 +46,8 @@ work/neulpum-dongnae/
 │       └── kidscafe-seed.json        # 실측 25곳 × 3일(12/29~31) 잔여석 (2026-12-29 00:52 KST 스냅샷)
 ├── scripts/
 │   ├── build_seed.py                 # PoC 실측 JSON → web/data/*-seed.json 재생성
-│   └── qc_screenshot.py              # 로컬 서버 + Playwright(Chromium) 390×844 스크린샷 → qc/
+│   ├── qc_screenshot.py              # 로컬 서버 + Playwright(Chromium) 390×844 스크린샷 → qc/
+│   └── live_check.py                 # GitHub Pages 라이브 URL 390×844 렌더·콘솔 오류·서비스워커 검증
 └── qc/
     ├── tab1-kidscafe-390x844.png     # 탭1 키즈카페 (뷰포트 캡처)
     ├── tab2-welfare-390x844.png      # 탭2 복지관 모집 (뷰포트 캡처)
