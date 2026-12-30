@@ -1,7 +1,7 @@
 # 늘품동네 — 동작·관악 복지관 모집 + 서울형 키즈카페 빈자리 (통합 MVP 1차 초안)
 
-2026-12-30 · **로컬 독립 프로젝트 초안** (`work/neulpum-dongnae/`).
-기존 실서비스/프로젝트(`care-app-*`, `modumoa`, `boxing-vr`, `galmanhande`, `neulpum-*` 등)는 건드리지 않았고, GitHub 저장소·배포(`sam deploy`)도 하지 않았습니다.
+2026-12-30 · **로컬 독립 프로젝트 초안** (`work/neulpum-dongnae/`) · GitHub 공개 저장소 <https://github.com/et993382-droid/neulpum-dongnae> · GitHub Pages 라이브 <https://et993382-droid.github.io/neulpum-dongnae/> (`gh-pages` 브랜치 = `web/` 내용 그대로)
+기존 실서비스/프로젝트(`care-app-*`, `modumoa`, `boxing-vr`, `galmanhande`, `neulpum-*` 등)는 건드리지 않았고, AWS 배포(`sam deploy`)는 하지 않았습니다.
 
 - 웹: 빌드 없는 모바일 PWA (순수 HTML/CSS/JS + Pretendard 로컬 폰트, 2탭)
 - 서버: AWS SAM (리전 `ap-northeast-2` 기본) — DynamoDB 온디맨드 1개 + HTTP API 3경로 + 수집 Lambda 2종 + EventBridge 스케줄
@@ -122,7 +122,7 @@ cd work/neulpum-dongnae/aws
 cp samconfig.toml.example samconfig.toml     # region = "ap-northeast-2" (서울 리전 필수)
 sam deploy                                     # 첫 배포면 sam deploy --guided
 ```
-배포 출력의 `ApiUrl`을 `web/config.js`의 `API_BASE`에 넣으면 웹이 실서버로 전환됩니다. (웹 호스팅은 이 초안 범위 밖 — S3/CloudFront나 기존 정적 호스팅에 `web/` 폴더를 올리면 됩니다.)
+배포 출력의 `ApiUrl`을 `web/config.js`의 `API_BASE`에 넣으면 웹이 실서버로 전환됩니다. (지금은 GitHub Pages <https://et993382-droid.github.io/neulpum-dongnae/>에 실측 스냅샷 모드로 공개 중 — `gh-pages` 브랜치를 `web/` 내용으로 다시 푸시하면 갱신됩니다.)
 
 ### 흑석종합사회복지관 `hswelfare.kr` 403 복구 확인 절차
 PoC 1~5일차 200 → 6·7일차 `HTTP 403 / 40B / 'Access from outside Korea is restricted.'` (해외 IP 지오블록). 차단 우회는 하지 않고 **서울 리전(`ap-northeast-2`, 국내 IP) Lambda에서 1회 재검증**합니다.
