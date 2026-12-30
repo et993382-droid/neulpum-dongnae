@@ -1,0 +1,212 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >-
+  Neulpum Dongnae MVP (ap-northeast-2) - Seoul kids cafe remaining-seat collector,
+  Dongjak/Gwanak welfare-center board collector, and HTTP API on one DynamoDB on-demand table.
+
+Parameters:
+  AllowedOrigin:
+    Type: String
+    Default: '*'
+    Description: Value for Access-Control-Allow-Origin (lock to your web origin after deploy)
+
+Resources:
+  # ---------------------------------------------------------------------------
+  # DynamoDB 온디맨드 테이블 1개 (PK, SK, ttl)
+  #   KIDSCAFE / META#<fcltyId>            시설 메타
+  #   KIDSCAFE / AVAIL#<yyyy-mm-dd>#<id>   날짜·시설별 잔여석(TTL 14일)
+  #   WELFARE  / ITEM#<contentHash>        복지관 모집·프로그램 항목
+  #   WELFARE  / HASH#<contentHash>        중복 skip용 seen 해시
+  #   SYSTEM   / RUN#kidscafe|RUN#welfare  수집 실행 요약
+  #   SYSTEM   / SOURCE#<siteKey>          기관별 수집 상태(흑석 재검증 로그 포함)
+  # ---------------------------------------------------------------------------
+  Table:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      TableName: neulpum-dongnae
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: PK
+          AttributeType: S
+        - AttributeName: SK
+          AttributeType: S
+      KeySchema:
+        - AttributeName: PK
+          KeyType: HASH
+        - AttributeName: SK
+          KeyType: RANGE
+      TimeToLiveSpecification:
+        AttributeName: ttl
+        Enabled: true
+      PointInTimeRecoverySpecification:
+        PointInTimeRecoveryEnabled: false
+      SSESpecification:
+        SSEEnabled: true
+
+  HttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: $default
+      Description: Neulpum Dongnae API (GET /kidscafe, GET /welfare, GET /health)
+
+  # ---------------------------------------------------------------------------
+  # 서울형 키즈카페 잔여석 수집 (우리동네키움포털 umppa.seoul.go.kr/icare)
+  #   매일 08:30 KST  = 23:30 UTC (전날)   cron(30 23 * * ? *)
+  #   매주 화 11:05 KST = 02:05 UTC 화요일  cron(5 2 ? * TUE *)   예약 오픈 직후
+  #   매주 화 17:00 KST = 08:00 UTC 화요일  cron(0 8 ? * TUE *)   오후 재확인
+  # ---------------------------------------------------------------------------
+  KidsCafeCollector:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: src/
+      Handler: collect-kidscafe.handler
+      Runtime: nodejs24.x
+      Architectures:
+        - arm64
+      MemorySize: 256
+      Timeout: 300
+      Description: Collect Seoul kids cafe remaining seats for Dongjak/Gwanak (25 facilities, next 3 days)
+      Environment:
+        Variables:
+          TABLE_NAME: !Ref Table
+          COLLECT_DELAY_MS: '300'
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - dynamodb:PutItem
+                - dynamodb:BatchWriteItem
+                - dynamodb:Query
+              Resource: !GetAtt Table.Arn
+      Events:
+        Daily0830Kst:
+          Type: Schedule
+          Properties:
+            Name: neulpum-dongnae-kidscafe-daily-0830-kst
+            Description: Daily 08:30 KST (23:30 UTC) kids cafe availability
+            Schedule: cron(30 23 * * ? *)
+        Tuesday1105Kst:
+          Type: Schedule
+          Properties:
+            Name: neulpum-dongnae-kidscafe-tue-1105-kst
+            Description: Tuesday 11:05 KST (02:05 UTC) after weekly 11:00 reservation open
+            Schedule: cron(5 2 ? * TUE *)
+        Tuesday1700Kst:
+          Type: Schedule
+          Properties:
+            Name: neulpum-dongnae-kidscafe-tue-1700-kst
+            Description: Tuesday 17:00 KST (08:00 UTC) afternoon re-check
+            Schedule: cron(0 8 ? * TUE *)
+
+  # ---------------------------------------------------------------------------
+  # 동작·관악 복지관 게시판 수집 (활성 7곳, 읽기 전용 1 GET/사이트, 1.5s 간격)
+  #   매일 09:30 KST = 00:30 UTC   cron(30 0 * * ? *)
+  # ---------------------------------------------------------------------------
+  WelfareCollector:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: src/
+      Handler: collect-welfare.handler
+      Runtime: nodejs24.x
+      Architectures:
+        - arm64
+      MemorySize: 256
+      Timeout: 300
+      Description: Collect Dongjak/Gwanak welfare center board posts (7 active boards, hash dedupe, admin filter)
+      Environment:
+        Variables:
+          TABLE_NAME: !Ref Table
+          COLLECT_DELAY_MS: '1500'
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - dynamodb:PutItem
+                - dynamodb:BatchWriteItem
+                - dynamodb:Query
+              Resource: !GetAtt Table.Arn
+      Events:
+        Daily0930Kst:
+          Type: Schedule
+          Properties:
+            Name: neulpum-dongnae-welfare-daily-0930-kst
+            Description: Daily 09:30 KST (00:30 UTC) welfare board collection
+            Schedule: cron(30 0 * * ? *)
+
+  # ---------------------------------------------------------------------------
+  # HTTP API function (CORS 헤더 직접 반환 + OPTIONS 사전요청 처리)
+  # ---------------------------------------------------------------------------
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: src/
+      Handler: api.handler
+      Runtime: nodejs24.x
+      Architectures:
+        - arm64
+      MemorySize: 256
+      Timeout: 15
+      Description: Neulpum Dongnae HTTP API (GET /kidscafe, /welfare, /health)
+      Environment:
+        Variables:
+          TABLE_NAME: !Ref Table
+          ALLOWED_ORIGIN: !Ref AllowedOrigin
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - dynamodb:Query
+              Resource: !GetAtt Table.Arn
+      Events:
+        GetKidscafe:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /kidscafe
+            Method: GET
+        OptionsKidscafe:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /kidscafe
+            Method: OPTIONS
+        GetWelfare:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /welfare
+            Method: GET
+        OptionsWelfare:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /welfare
+            Method: OPTIONS
+        GetHealth:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /health
+            Method: GET
+        OptionsHealth:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /health
+            Method: OPTIONS
+
+Outputs:
+  ApiUrl:
+    Description: HTTP API base URL (set this as API_BASE in web/config.js)
+    Value: !Sub 'https://${HttpApi}.execute-api.${AWS::Region}.amazonaws.com'
+  TableName:
+    Description: DynamoDB table
+    Value: !Ref Table
+  KidsCafeCollectorName:
+    Description: Kids cafe collector function name
+    Value: !Ref KidsCafeCollector
+  WelfareCollectorName:
+    Description: Welfare collector function name
+    Value: !Ref WelfareCollector

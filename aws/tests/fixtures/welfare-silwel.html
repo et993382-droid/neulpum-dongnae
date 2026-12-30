@@ -1,0 +1,901 @@
+<script type="text/javascript">
+function help_swf(){
+     width = "700"
+     height= "750"
+     width2 = width / 2
+     height2 = height / 2
+     ww = screen.width / 2
+     hh = screen.height / 2
+     var left = ww - width2
+     var top = hh - height2 - 100
+     var url1 = "/v2/modules/board/help_PotEncoder.php";
+     var win = window.open(url1,"detail","width=" + width + ",height=" + height + ",scrollbars=yes");
+}
+</script>	 
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+	<head>
+	   <!-- info_banner 클래스 css 스타일 파일 -->
+		<link rel="stylesheet" href="/v2/css/info_banner.css">
+		
+		<title>프로그램 미리보기 | 실로암시각장애인복지관</title>
+        <meta name="description" content="실로암시각장애인복지관의 주요 공지사항과 안내 소식을 확인할 수 있습니다.">
+        <link rel="canonical" href="https://www.silwel.or.kr/v2/modules/board/board.php?tbl=board_comm_notice">
+        
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="프로그램 미리보기 | 실로암시각장애인복지관">
+        <meta property="og:description" content="실로암시각장애인복지관의 주요 공지사항과 안내 소식을 확인할 수 있습니다.">
+        <meta property="og:url" content="https://www.silwel.or.kr/v2/modules/board/board.php?tbl=board_comm_notice">
+		
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" >
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta content="user-scalable=yes, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width" name="viewport">
+		<link href='/v2/css/ui_content.css?ver=28' rel="stylesheet" type="text/css" >
+		<link href="https://fonts.googleapis.com/css?family=Nanum+Gothic:400,700,800&amp;subset=korean" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:100,300,400,500,700&amp;subset=korean" rel="stylesheet">
+		<script type="text/javascript" src="/v2/js/jquery-2.2.4.min.js"></script>
+<!--  		요구사항 게시판은 전자결재로 옮기려고 하는중 그래서 js나 css도 추가를 함--> 
+
+  
+     	 	
+<!-- 		<script type="text/javascript" src="/v2/js/jquery-2.2.4.min.js"></script> -->
+		<script type="text/javascript" src="/v2/js/jquery.easing.1.3.js"></script>
+		<script type="text/javascript" src="/v2/js/menu.js"></script>
+		<style type="text/css">
+	#board_comm_program li a.board_comm_program {
+	text-decoration:none;color:#4787C7;
+	}
+	
+	.requirement_title {
+	   margin-left: 30px !important;
+	   margin-bottom: 16px !important;
+	}
+</style>
+<style>
+	body {font-family:'Noto Sans KR',sans-serif;font-weight:400;}
+	
+	
+.tit {
+    display: block;
+    /* white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; */
+}
+
+.photo-gallery {
+    display: flex;       /* Flexbox 레이아웃 적용 */
+    flex-wrap: wrap;     /* 아이템들이 공간이 없으면 다음 줄로 넘어가도록 설정 */
+    margin: 0 -10px;     /* 아이템 좌우 여백을 위한 음수 마진 */
+}
+
+/* 1단계에서 추가한 개별 photo-item 스타일 */
+.photo-item {
+    box-sizing: border-box; /* padding과 border를 너비에 포함시켜 계산을 쉽게 함 */
+    padding: 0 10px;        /* 아이템 좌우 간격을 위한 여백 */
+    margin-bottom: 20px;    /* 아이템 상하 간격을 위한 여백 */
+
+    /* 기본 상태 (PC): 한 줄에 3개 */
+    flex: 0 0 33.333%;       /* 너비를 33.333%로 고정 */
+    max-width: 33.333%;
+}
+
+/* box1 내부 요소 스타일 조정 */
+.photo-item .box1 {
+    border: 1px solid #eee;
+    padding: 15px;
+    height: 100%; /* 높이를 100%로 채워 같은 줄의 아이템 높이를 맞춤 */
+    display: flex;
+    flex-direction: column;
+}
+.box1_data_wrap {
+    text-align: center;
+    margin-top: auto;
+}
+.photo-item .box1 .photo img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover; /* 이미지가 영역에 꽉 차도록 설정 */
+}
+
+
+@media (max-width: 1024px) {
+    .photo-item {
+        /* 한 줄에 2개 */
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 600px) {
+    .photo-item {
+        /* 한 줄에 1개 */
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .photo-gallery {
+      margin: 0; /* 모바일에서는 좌우 음수 마진 제거 */
+    }
+
+    .photo-item {
+      padding: 0; /* 모바일에서는 좌우 패딩 제거 */
+    }
+}
+</style>
+	</head>
+
+	<body>
+		<ul id="skip_navi">
+			<li><a href="#content">본문 바로가기</a></li>
+			<li><a href="#gnb">메인메뉴 바로가기</a></li>
+		</ul>
+		<div id="wrapper">
+			<!-- header -->
+			<header id="header">
+				
+
+
+<!-- 로그인, 로그아웃 상태 동기화 함수 파일 -->
+<script src="/v2/member/js/log_session_synchronize.js"></script>
+
+<script>
+    $(document).ready(function(){
+        $(".menudown>a, .menudown3>a").click(function(e){
+            e.preventDefault(); // a 태그의 기본 이동 기능 차단
+            var submenu = $(this).next("ul");
+
+            if( submenu.is(":visible") ){
+                submenu.slideUp();
+            }else{
+                submenu.slideDown();
+            }
+        });
+    });
+
+</script>
+<style type="text/css">
+	.menudown a{
+		background-image: url(/v2/img/ic_mb_dot.png);
+		background-repeat:no-repeat;
+		background-position:90%;
+		background-size:20px;
+	}
+	.menudown2 a{
+	   background-image: url(/v2/img/ic_mb_dot1.png);
+	}
+	.menudown2 >menudown3{
+	   background-image: url(/v2/img/ic_mb_dot1.png);
+	}
+	.menudown3 a{
+		background-image: url(/v2/img/ic_mb_dot.png);
+		background-repeat:no-repeat;
+		background-position:90%;
+		background-size:12px;
+	}
+
+	.no_down a{
+	   background-image: url(/v2/img/ic_mb_dot1.png);
+	}
+</style>
+<style>
+    @font-face{
+    	font-family:cm220102;
+    	src:url('/v2/css/cm220102.ttf');
+    }
+    </style>
+
+
+
+		<div>
+			<!-- header -->
+			<header id="header">
+				<div class="head_box">
+				<div style="float:left">
+					<h1 class="logo"><a href="/v2/index.php"><img src="/v2/img/logo.png" alt="실로암시각장애인복지관"></a></h1>
+				</div>
+				<div>
+									</div>
+					<div class="topLink">
+
+ 											<ul class="linkLft">
+                        	<li class="ic1">
+                        		<a href="http://www.eyefree.org/" target="_blank" title="실로암e도서관 아이프리 새창열림" style="background: none !important; display: flex; justify-content: center; align-items: center;">
+                        			<img src="/v2/img/top_icon1.png" alt="실로암e도서관 아이프리" style="display: block; width:32px; height: 32px;"/>
+                        		</a>
+                        	</li>
+                        	<li class="ic2">
+                        		<a href="https://naver.me/54LbUPu5" target="_blank" title="S갤러리 새창열림" style="background: none !important; display: flex; justify-content: center; align-items: center;">
+                        			<img src="/v2/img/top_icon2.png" alt="S갤러리" style="display: block; width:32px; height: 32px;"/>
+                        		</a>
+                        	</li>
+                        	<li class="ic4">
+                        		<a href="https://www.instagram.com/siloam1997/" target="_blank" title="실로암인스타 새창열림" style="background: none !important; display: flex; justify-content: center; align-items: center;">
+                        			<img src="/v2/img/top_icon3.png" alt="실로암인스타" style="display: block; width:32px; height: 32px;"/>
+                        		</a>
+                        	</li>
+                        	<li class="ic5">
+                        		<a href="https://happylog.naver.com/silwel.do" target="_blank" title="실로암해피빈 새창열림" style="background: none !important; display: flex; justify-content: center; align-items: center;">
+                        			<img src="/v2/img/top_icon4.png" alt="실로암해피빈" style="display: block; width:40px; height: 40px;"/>
+                        		</a>
+                        	</li>
+                        	<li class="ic6">
+                        		<a href="https://www.youtube.com/@sisoTV_" target="_blank" title="실로암유튜브 새창열림" style="background: none !important; display: flex; justify-content: center; align-items: center;">
+                        			<img src="/v2/img/top_icon5.png" alt="실로암유튜브" style="display: block; width:32px; height: 32px;"/>
+                        		</a>
+                        	</li>
+                        	<li class="ic7">
+                        		<a href="https://pf.kakao.com/_AjQJT" target="_blank" title="실로암카카오채널 새창열림" style="background: none !important; display: flex; justify-content: center; align-items: center;">
+                        			<img src="/v2/img/top_icon6.png" alt="실로암카카오채널" style="display: block; width:32px; height: 32px;"/>
+                        		</a>
+                        	</li>
+                        	<li class="ic8">
+                        		<a href="http://insik.siledu.org/" target="_blank" title="인식개선교육센터 새창열림" style="background: none !important; display: flex; justify-content: center; align-items: center;">
+                        			<img src="/v2/img/top_icon7.png" alt="인식개선교육센터" style="display: block; width:32px; height: 32px;"/>
+                        		</a>
+                        	</li>
+                        </ul>
+					
+										<ul class="linkRit">
+						<li style="padding:0 5px"><a href="/lng/eng">English</a></li>
+						<li style="padding:0 5px"><a href="/lng/jp">日本語</a></li>
+						<li style="padding:0 5px"><a href="/lng/chi">中國語</a></li>
+						<!-- <li style="padding:7px 5px 0"><span style="border-right:1px solid #666"></span></li> -->
+						</li><li style='padding:0 5px;'><a href='/v2/member/login.php'>로그인</a></li><li style='padding:0 5px;'><a href='/v2/member/join.php'>회원가입</a></li>											</ul>
+									</div>
+
+
+					<button type="button" class="btnMenu"><span>메뉴열기</span></button>
+					<!-- 상단메뉴 -->
+					<div style="clear:both"></div>
+					<nav id="gnb" style="width:75%">
+						<ul class="gnb">
+							<li><a href="/v2/business/intro_business.php?num=1&sub=1"><b>사업소개</b></a>
+								<ul style="padding-left:28%">
+									<li><a href="/v2/business/intro_business.php?num=1">복지관</a></li>
+									<li><a href="/v2/business/intro_business.php?num=2">학습지원센터</a></li>
+									<li><a href="/v2/business/intro_business.php?num=3">음악재활센터</a></li>
+									<li><a href="/v2/business/intro_business.php?num=5">설리번학습지원센터</a></li>
+									<li><a href="/v2/business/intro_business.php?num=6">시청각장애인<br/>학습지원센터</a></li>
+									<li><a href="/v2/business/intro_business.php?num=4">국제장애인지원센터</a></li>
+								</ul>
+							</li>
+							<li><a href="/v2/modules/work/work_diary.php"><b>소식알림</b></a>
+								<ul style="padding-left:28%">
+									<li><a href="/v2/modules/work/work_diary.php">프로그램 일정</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_notice">공지사항</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_program">프로그램 미리보기</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_siloamnews">실로암 뉴스 S-tand</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_album01">실로암 S-tory</a></li>
+									<li><a href="/v2/modules/news/news_list.php?type=1">실로암 Page</a></li>
+									<li><a href="/v2/modules/visit/visit_list.php">기관견학</a></li>
+<!-- 									<li><a href="/v2/modules/board/board.php?tbl=board_bnt_book01&m=04">자료실</a></li> -->
+<!-- 									<li><a href="/v2/modules/board/board.php?tbl=board_bnt_">자료실</a></li> -->
+                                        									<li><a href="/v2/modules/board/board_view.php?tbl=board_meal_plan&id=234">실로암 밥상</a></li>
+								</ul>
+							</li>
+							<li><a href="/v2/modules/support/support.php"><b>따뜻한 나눔</b></a>
+								<ul style="padding-left:28%">
+									<li><a href="/v2/modules/support/support.php">따뜻한 후원</a></li>
+									<li><a href="/v2/modules/volunteer/volunteer.php">따뜻한 봉사</a></li>
+									<li><a href="/v2/warm_sharing/warm_sharing.php">장애친화공간</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_goodneighbors">희망파트너</a></li>
+								</ul>
+							</li>
+							<li><a href="/v2/blind/chapt01.php?m=01"><b>시각장애이해</b></a>
+								<ul style="padding-left:22%">
+									<li><a href="/v2/blind/chapt01.php?m=01">시각장애 이해</a></li>
+									<li><a href="/v2/blind/chapt02_01.php?m=02">시각장애 이해교육</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_bnt_book01&m=03">발간도서</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_bnt_book02&m=03">촉각도서</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_instrument&m=03&c=6">보조기기(하드웨어)</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_instrument&m=03&c=5">보조기기(소프트웨어)</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_instrument&m=03&c=8">생활용구</a></li>
+									<!--
+									<li><a href="/v2/modules/bookntoy/P05-1.php?m=P05">점자의 이해</a></li>
+									<li><a href="/v2/modules/bookntoy/P02-1.php?m=02">도서</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_instrument&m=03&c=6">보조공학</a></li>
+									 -->
+								</ul>
+							</li>
+							<li><a href="/v2/vision.php"><b>기관소개</b></a>
+								<ul style="padding-left:28%">
+									<li><a href="/v2/greeting/greet.php">인사말</a></li>
+									<li><a href="/v2/vision.php">운영철학</a></li>
+									<li><a href="/v2/history/history.php">연혁</a></li>
+									<li><a href="/v2/modules/workmembers/organ.php?m=02">조직</a></li>
+									<li><a href="/v2/sil_user_rights.php?page=participation&m=03">이용자인권</a></li>
+									<li><a href="/v2/facility.php">시설안내</a></li>
+									<li><a href="/v2/map.php">오시는 길</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_sil_apply">채용공고</a></li>
+								</ul>
+							</li>
+						</ul>
+					</nav>
+					<!-- //상단메뉴 -->
+					<!-- 모바일메뉴 -->
+					<nav id="mGnb">
+						<button type="button" class="btnMenuClose"><span>메뉴닫기</span></button>
+						<ul>
+							<li class="menudown"><a href="/v2/business/intro_business.php?num=1&sub=1">사업소개</a>
+								<ul>
+									<li class="menudown2"><a href="/v2/business/intro_business.php?num=1">복지관</a></li>
+									<li class="menudown2"><a href="/v2/business/intro_business.php?num=2">학습지원센터</a></li>
+									<li class="menudown2"><a href="/v2/business/intro_business.php?num=3">음악재활센터</a></li>
+									<li class="menudown2"><a href="/v2/business/intro_business.php?num=5">설리번학습지원센터</a></li>
+									<li class="menudown2"><a href="/v2/business/intro_business.php?num=6">시청각장애인학습지원센터</a></li>
+									<li class="menudown2"><a href="/v2/business/intro_business.php?num=4">국제장애인지원센터</a></li>
+								</ul>
+							</li>
+							<li class="menudown"><a href="/v2/modules/work/work_diary.php">소식알림</a>
+								<ul>
+									<li class="menudown2"><a href="/v2/modules/work/work_diary.php">프로그램 일정</a></li>
+									<li class="menudown3"><a href="/v2/modules/board/board.php?tbl=board_comm_notice">공지사항</a>
+										<ul>
+											<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_comm_notice">공지사항</a></li>
+											<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_comm_assistance&m=01">활동보조사</a></li>
+											<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_comm_workassist&m=01">근로지원인</a></li>
+											<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_comm_resourceshare&m=01">자원나눔</a></li>
+											<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_comm_ombudsman&m=01">실로암 옴부즈만</a></li>
+										</ul>
+									</li>
+									<li class="menudown2"><a href="/v2/modules/board/board.php?tbl=board_comm_program">프로그램 미리보기</a></li>
+									<li class="menudown2"><a href="/v2/modules/board/board.php?tbl=board_comm_siloamnews">실로암 뉴스 S-tand </a></li>
+									<li class="menudown3"><a href="/v2/modules/board/board.php?tbl=board_comm_album01&m=02">실로암 S-tory</a>
+										<ul>
+											<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_comm_album01&m=02">실로암 S-ketch</a></li>
+											<li class="no_down"><a href="/v2/modules/board/s_youtube.php">실로암 TV</a></li>
+										</ul>
+									</li>
+									<li class="menudown3"><a href="#">실로암 Page</a>
+										<ul>
+											<li class="no_down"><a href="/v2/modules/news/news_list.php?type=1&m=03">실로암 E-Book</a></li>
+											<li class="no_down"><a href="/v2/modules/news/news_list.php?type=2&m=03">홍보간행물</a></li>
+											<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_comm_newsletter&m=03">뉴스레터</a></li>
+										</ul>
+									</li>
+									<li class="menudown2"><a href="/v2/modules/visit/visit_list.php">기관견학</a></li>
+<!-- 									<li class="menudown3"><a href="#">자료실</a> -->
+<!-- 										<ul> -->
+<!--         									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_bnt_book01&m=04">발간도서</a></li> -->
+<!--         									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_bnt_book02&m=04">촉각도서</a></li> -->
+<!--         									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_instrument&m=04&c=6">보조기기(하드웨어)</a></li> -->
+<!--         									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_instrument&m=04&c=5">보조기기(소프트웨어)</a></li> -->
+<!--         									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_instrument&m=04&c=8">생활용구</a></li> -->
+<!--         								</ul> -->
+<!-- 									</li> -->
+									<li class="menudown2"><a href="/v2/modules/board/board.php?tbl=board_meal_plan">실로암 밥상</a></li>
+								</ul>
+							</li>
+							<li class="menudown"><a href="#">따뜻한 나눔</a>
+								<ul>
+									<li class="menudown3"><a href="#">따뜻한 후원</a>
+										<ul>
+											<li class="no_down"><a href="/v2/modules/support/support.php">후원안내</a></li>
+											<li class="no_down"><a href="/v2/modules/support/support_write.php?m=01">후원신청</a></li>
+											<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_sp_report&m=01">후원보고</a></li>
+										</ul>
+									</li>
+									<li class="menudown3"><a href="#">따뜻한 봉사</a>
+										<ul>
+											<li class="no_down"><a href="/v2/modules/volunteer/volunteer.php">자원봉사 안내</a></li>
+											<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_sp_notice&m=02">공지사항</a></li>
+        									<li class="no_down"><a href="/v2/modules/volunteer/volunteer_write.php?m=02">성인 자원봉사 신청</a></li>
+        									<li class="no_down"><a href="/v2/modules/volunteer/volunteer_write_ns.php?m=02">청소년 자원봉사 신청</a></li>
+        																					<li class="no_down"><a href="/v2/modules/volunteer/voiceroom/voiceroom_list.php?m=02">녹음스튜디오 신청</a></li>
+											        									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_sp_epilogue&m=02">자원봉사 후기</a></li>
+										</ul>
+									</li>
+									<li class="menudown2"><a href="/v2/warm_sharing/warm_sharing.php">장애친화공간</a></li>
+									<li class="menudown2"><a href="/v2/modules/board/board.php?tbl=board_goodneighbors">희망파트너</a></li>
+								</ul>
+							</li>
+							<li class="menudown"><a href="#">시각장애이해</a>
+								<ul>
+									<li class="menudown3"><a href="#">시각장애 이해</a>
+										<ul>
+											<li class="no_down"><a href="/v2/blind/chapt01.php?m=01">정의 및 분류</a></li>
+											<li class="no_down"><a href="/v2/blind/chapt5.php?m=01">에티켓</a></li>
+											<li class="no_down"><a href="/v2/modules/bookntoy/P02-1.php?m=01">대체도서</a></li>
+											<li class="no_down"><a href="/v2/blind/instrument.php?m=01">보조공학</a></li>
+											<li class="no_down"><a href="/v2/new_board/list.php?tbl=info_share&m=01">알아두면 도움 되는 복지정보</a></li>
+										</ul>
+									</li>
+									<li class="menudown3"><a href="#">시각장애 이해교육</a>
+										<ul>
+											<li class="no_down"><a href="/v2/blind/chapt02_01.php?m=02">장애인식개선 프로그램</a></li>
+											<li class="no_down"><a href="/v2/blind/chapt02_02.php?m=02">직장 내 장애인식개선 교육</a></li>
+										</ul>
+									</li>
+									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_bnt_book01&m=04">발간도서</a></li>
+        									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_bnt_book02&m=03">촉각도서</a></li>
+        									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_instrument&m=03&c=6">보조기기(하드웨어)</a></li>
+        									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_instrument&m=03&c=5">보조기기(소프트웨어)</a></li>
+        									<li class="no_down"><a href="/v2/modules/board/board.php?tbl=board_instrument&m=03&c=8">생활용구</a></li>
+								</ul>
+							</li>
+							<li class="menudown"><a href="#">기관소개</a>
+								<ul>
+									<li class="menudown2"><a href="/v2/greeting/greet.php">인사말</a></li>
+									<li class="menudown3"><a href="#">운영철학</a>
+										<ul>
+											<li class="no_down"><a href="/v2/vision.php">운영철학</a></li>
+											<li class="no_down"><a href="/v2/sil_ci.php?m=01">CI</a></li>
+											<li class="menudown2"><a href="/v2/ethics.php?m=01">윤리경영</a></li>
+										</ul>
+									</li>
+									<li class="menudown2"><a href="/v2/history/history.php">연혁</a></li>
+									<li class="menudown3"><a href="#">조직</a>
+										<ul>
+											<li class="no_down"><a href="/v2/modules/workmembers/organ.php?m=02">조직도</a></li>
+											<li class="no_down"><a href="/v2/committee.php?m=02">운영위원회</a></li>
+											<li class="no_down"><a href="/v2/monitoring.php?m=02">실로암옴부즈만</a></li>
+										</ul>
+									</li>
+									<li class="menudown3"><a href="#">이용자인권</a>
+										<ul>
+											<li class="no_down"><a href="/v2/sil_user_rights.php?page=participation&m=03">이용자 참여</a></li>
+											<li class="no_down"><a href="/v2/sil_user_rights.php?page=grievance&m=03">고충 및 인권 진정 접수 경로</a></li>
+											<li class="no_down"><a href="/v2/sil_user_rights.php?page=abuse&m=03">이용자 인권 보호 및 학대예방 안내</a></li>
+											<li class="no_down"><a href="/v2/sil_user_rights.php?page=ethics&m=03">이용자에 대한 윤리 전문보기</a></li>
+										</ul>
+									</li>
+									<li class="menudown2"><a href="/v2/facility.php">시설안내</a></li>
+									<li class="menudown2"><a href="/v2/map.php">오시는 길</a></li>
+									<li class="menudown2"><a href="/v2/modules/board/board.php?tbl=board_sil_apply">채용공고</a></li>
+								</ul>
+							</li>
+													<li style='padding:0 5px;'><a href='/v2/member/login.php'>로그인</a></li><li style='padding:0 5px;'><a href='/v2/member/join.php'>회원가입</a></li>
+										</ul>
+					</nav>
+					<!-- //모바일메뉴 -->
+					<div class="fix_bg"></div>
+				</div>
+			</header>
+		</div>
+
+		
+	<script>
+      function smsgo(){
+        window.open('/v2/modules/sms/sms.php','test','width=850px,height=400px,toolbars=no,resizable=yes,scrollbars=no,location=no')
+        }
+
+      function checkMove(sel) {
+    	    var url = sel.value;
+
+    	    // 기본 선택(#)이면 아무 것도 안 함
+    	    if (url === "#") return false;
+
+    	    // Tactile Siloam만 '준비중' 알림 후 이동 막기
+    	    if (url.indexOf("tactilesiloam.oopy.io") !== -1) {
+    	      alert("준비중입니다.");
+    	      return false; // submit(이동) 취소
+    	    }
+
+    	    // 나머지는 기존 move()로 이동
+    	    move(sel);
+    	    return false; // move()에서 이동 처리하므로 submit은 막음
+    	  }
+
+</script>
+			</header>
+			<!-- //header -->
+			
+			<div class="subSkin random_bg">
+    <p><span>보냄을 받은 복지관</span> "세상과 함께 행복을 바라보다"</p>
+</div>
+
+<script>
+  const bgClasses = ['bg1', 'bg2', 'bg3', 'bg4'];
+
+  document.querySelectorAll('.random_bg').forEach(el => {
+    const randomClass = bgClasses[Math.floor(Math.random() * bgClasses.length)];
+    el.classList.add(randomClass);
+  });
+</script>			
+			<!-- container -->
+			<div id="subContainer">
+				<!-- 왼쪽영역 -->
+				
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+
+
+
+	<body>
+		<aside id="lnbCon">
+					<h2>소식알림</h2>
+					<nav>
+						<ul id="lnb">
+							<li><a href="/v2/modules/work/work_diary.php">프로그램 일정</a></li>
+													<li class="has-sub"><a href="#">공지사항</a>
+														<ul>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_notice&m=01">공지사항</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_assistance&m=01">활동지원사</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_workassist&m=01">근로지원인</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_resourceshare&m=01">자원나눔</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_ombudsman&m=01">실로암 옴부즈만</a></li>
+								</ul>
+							</li>
+							<li><a href="/v2/modules/board/board.php?tbl=board_comm_program">프로그램 미리보기</a></li>
+							<li><a href="/v2/modules/board/board.php?tbl=board_comm_siloamnews">실로암 뉴스 S-tand</a></li>
+													<li class="has-sub"><a href="#">실로암 S-tory</a>
+														<ul>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_album01&m=02">실로암 S-ketch</a></li>
+									<!-- <li><a href="/v2/modules/board/board.php?tbl=board_comm_album02&m=02">영상</a></li> -->
+									<li><a href="/v2/modules/board/s_youtube.php">실로암 TV</a></li>
+								</ul>
+							</li>
+													<li class="has-sub"><a href="#">실로암 Page</a>
+														<ul>
+									<li><a href="/v2/modules/news/news_list.php?type=1&m=03">실로암 E-Book</a></li>
+									<li><a href="/v2/modules/news/news_list.php?type=2&m=03">홍보간행물</a></li>
+									<li><a href="/v2/modules/board/board.php?tbl=board_comm_newsletter&m=03">뉴스레터</a></li>
+								</ul>
+							</li>
+							<li><a href="/v2/modules/visit/visit_list.php">기관견학</a></li>
+							
+						<!-- 							<li class="has-sub"><a href="#">자료실</a> -->
+						<!-- 								<ul> -->
+<!-- 									<li><a href="/v2/modules/board/board.php?tbl=board_bnt_book01&m=04">발간도서</a></li> -->
+<!-- 									<li><a href="/v2/modules/board/board.php?tbl=board_bnt_book02&m=04">촉각도서</a></li> -->
+<!-- 									<li><a href="/v2/modules/board/board.php?tbl=board_instrument&m=04&c=6">보조기기(하드웨어)</a></li> -->
+<!-- 									<li><a href="/v2/modules/board/board.php?tbl=board_instrument&m=04&c=5">보조기기(소프트웨어)</a></li> -->
+<!-- 									<li><a href="/v2/modules/board/board.php?tbl=board_instrument&m=04&c=8">생활용구</a></li> -->
+<!-- 								</ul> -->
+<!-- 							</li> -->
+							<li><a href="/v2/modules/board/board.php?tbl=board_meal_plan">실로암 밥상</a></li>
+						</ul>
+					</nav>
+				</aside>
+	</body>
+</html>				<!-- //왼쪽영역 -->
+			
+				<!-- 콘텐츠 영역 -->
+				<div id="content">
+					<div class="location">
+						<ul>
+							<li class="home"><a href="/v2/index.php">홈</a></li>
+							        					    <li>소식알림</li>
+					        					        
+					        
+<!-- 							<li>소식알림</li> -->
+							<li>프로그램 미리보기</li>
+						</ul>
+					</div>
+
+										
+					
+              <!-- 제목 (예: 요구사항 게시판) -->
+					
+						<div>
+
+						</div>                        <!-- 사진게시판 끝 -->
+						<div class="con_box">
+						    
+                               
+														<table cellpadding='0' cellspacing='0' summary='프로그램 미리보기 게시판 입니다1212. 게시판의 구조는 번호, 제목, 첨부, 작성자, 작성일, 조회수 순으로 되어있습니다.' class='listTypeA mbTb'>
+							<caption>프로그램 미리보기 게시판</caption>
+														
+								<colgroup>
+								<col style='width:5px'>
+								<col style='width:55px'><col style='width:375px'><col style='width:40px'>
+								<col style='width:60px'>
+								<col style='width:85px'>
+								<col style='width:55px'>
+								<col style='width:4px'>
+								</colgroup>
+								<thead>				
+								<tr>
+								<th scope='col' class='th_bg1'></th>
+								<th scope='col' class='th_bg2' style='width:1000px'> &nbsp;번호</th><th scope='col' class='th_bg2'>제 목</th><th scope='col' class='th_bg2'>첨부</th>
+								<th scope='col' class='th_bg2'>작성자</th>
+								<th scope='col' class='th_bg2'>작성일</th>
+								<th scope='col' class='th_bg2'>조회</th>
+								<th scope='col' class='th_bg3'></th>
+								</tr>   
+								</thead>
+								<tbody>
+                                                <tr class='noBg'><td></td><td class='mp'>&nbsp;<span class='noTxt'>공지</span></td><td class='subject'>
+                                                    <a href='./board_view.php?tbl=board_comm_program&id=198&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp; [안내] 2027년 1월~3월 신규 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;이다영</td><td>&nbsp;2026-12-17</td>
+										<td>&nbsp;193</td>
+										<td></td>
+										</tr>  
+                                                <tr class='noBg'><td></td><td class='mp'>&nbsp;<span class='noTxt'>공지</span></td><td class='subject'>
+                                                    <a href='./board_view.php?tbl=board_comm_program&id=197&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp; [안내] 2027년 1월~3월 자립 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;이다영</td><td>&nbsp;2026-12-17</td>
+										<td>&nbsp;161</td>
+										<td></td>
+										</tr>  
+                                                <tr class='noBg'><td></td><td class='mp'>&nbsp;<span class='noTxt'>공지</span></td><td class='subject'>
+                                                    <a href='./board_view.php?tbl=board_comm_program&id=196&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2027년 1월~3월 건강여가 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;이다영</td><td>&nbsp;2026-12-17</td>
+										<td>&nbsp;152</td>
+										<td></td>
+										</tr>  
+                                                <tr class='noBg'><td></td><td class='mp'>&nbsp;<span class='noTxt'>공지</span></td><td class='subject'>
+                                                    <a href='./board_view.php?tbl=board_comm_program&id=195&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2027년 1월~3월 정보화 및 평생교육 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;이다영</td><td>&nbsp;2026-12-17</td>
+										<td>&nbsp;164</td>
+										<td></td>
+										</tr>  
+                                                <tr class='noBg'><td></td><td class='mp'>&nbsp;<span class='noTxt'>공지</span></td><td class='subject'>
+                                                    <a href='./board_view.php?tbl=board_comm_program&id=194&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp; [안내] 2027년 1월~3월 학습지원 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;이다영</td><td>&nbsp;2026-12-17</td>
+										<td>&nbsp;65</td>
+										<td></td>
+										</tr>  
+                                                <tr class='noBg'><td></td><td class='mp'>&nbsp;<span class='noTxt'>공지</span></td><td class='subject'>
+                                                    <a href='./board_view.php?tbl=board_comm_program&id=193&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp; [안내] 2027년 1월~3월 직업재활 및 평가 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;이다영</td><td>&nbsp;2026-12-17</td>
+										<td>&nbsp;58</td>
+										<td></td>
+										</tr>  
+                                                <tr class='noBg'><td></td><td class='mp'>&nbsp;<span class='noTxt'>공지</span></td><td class='subject'>
+                                                    <a href='./board_view.php?tbl=board_comm_program&id=192&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2027년 1월~3월 설리번학습지원센터 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;이다영</td><td>&nbsp;2026-12-17</td>
+										<td>&nbsp;118</td>
+										<td></td>
+										</tr>  
+                                                <tr class='noBg'><td></td><td class='mp'>&nbsp;<span class='noTxt'>공지</span></td><td class='subject'>
+                                                    <a href='./board_view.php?tbl=board_comm_program&id=191&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp; [안내] 2027년 1월~3월 실로암시청각장애인학습지원센터 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;이다영</td><td>&nbsp;2026-12-17</td>
+										<td>&nbsp;56</td>
+										<td></td>
+										</tr>  
+                                                <tr class='noBg'><td></td><td class='mp'>&nbsp;<span class='noTxt'>공지</span></td><td class='subject'>
+                                                    <a href='./board_view.php?tbl=board_comm_program&id=190&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2027년 1월~3월 야간 및 주말 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;이다영</td><td>&nbsp;2026-12-17</td>
+										<td>&nbsp;61</td>
+										<td></td>
+										</tr>  
+                                                 <tr><td></td><td class='mp'>&nbsp;103</td><td class='subject'>
+                                                        <a href='./board_view.php?tbl=board_comm_program&id=181&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2026년 10월~12월 신규 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;실로암</td><td>&nbsp;2026-09-23</td>
+										<td>&nbsp;867</td>
+										<td></td>
+										</tr>  
+                                                 <tr><td></td><td class='mp'>&nbsp;102</td><td class='subject'>
+                                                        <a href='./board_view.php?tbl=board_comm_program&id=188&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2026년 10월~12월 자립 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;실로암</td><td>&nbsp;2026-09-23</td>
+										<td>&nbsp;571</td>
+										<td></td>
+										</tr>  
+                                                 <tr><td></td><td class='mp'>&nbsp;101</td><td class='subject'>
+                                                        <a href='./board_view.php?tbl=board_comm_program&id=187&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2026년 10월~12월 건강여가 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;실로암</td><td>&nbsp;2026-09-23</td>
+										<td>&nbsp;711</td>
+										<td></td>
+										</tr>  
+                                                 <tr><td></td><td class='mp'>&nbsp;100</td><td class='subject'>
+                                                        <a href='./board_view.php?tbl=board_comm_program&id=186&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2026년 10월~12월 정보화 및 평생교육 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;실로암</td><td>&nbsp;2026-09-23</td>
+										<td>&nbsp;622</td>
+										<td></td>
+										</tr>  
+                                                 <tr><td></td><td class='mp'>&nbsp;99</td><td class='subject'>
+                                                        <a href='./board_view.php?tbl=board_comm_program&id=185&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2026년 10월~12월 학습지원 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;실로암</td><td>&nbsp;2026-09-23</td>
+										<td>&nbsp;204</td>
+										<td></td>
+										</tr>  
+                                                 <tr><td></td><td class='mp'>&nbsp;98</td><td class='subject'>
+                                                        <a href='./board_view.php?tbl=board_comm_program&id=184&m=&c=&page=1&page_num=15&select_srch=&term1=' >
+                                                        <span>&nbsp;[안내] 2026년 10월~12월 직업재활 및 평가 프로그램 </span></a></td><td>&nbsp; </td>
+										<td>&nbsp;실로암</td><td>&nbsp;2026-09-23</td>
+										<td>&nbsp;231</td>
+										<td></td>
+										</tr>  							</tbody>
+							</table>
+
+						<!-- <div style="display:none;">게시판	</div> -->
+						
+						<div class="page">
+						<a href='#' class='on'><span style=font-size:14px;><span class=hidden>현재</span>1<span class=hidden>페이지</span></span></a><a href=?tbl=board_comm_program&page=2&page_num=15&select_srch=&term1=&m=&c= title='2 페이지'>2</a><a href=?tbl=board_comm_program&page=3&page_num=15&select_srch=&term1=&m=&c= title='3 페이지'>3</a><a href=?tbl=board_comm_program&page=4&page_num=15&select_srch=&term1=&m=&c= title='4 페이지'>4</a><a href=?tbl=board_comm_program&page=5&page_num=15&select_srch=&term1=&m=&c= title='5 페이지'>5</a><a href=?tbl=board_comm_program&page=6&page_num=15&select_srch=&term1=&m=&c= title='6 페이지'>6</a><a href=?tbl=board_comm_program&page=7&page_num=15&select_srch=&term1=&m=&c= title='7 페이지'>7</a><a href=?tbl=board_comm_program&page=8&page_num=15&select_srch=&term1=&m=&c= title='8 페이지'>8</a><a href=?tbl=board_comm_program&page=9&page_num=15&select_srch=&term1=&m=&c= title='9 페이지'>9</a><a href=?tbl=board_comm_program&page=10&page_num=15&select_srch=&term1=&m=&c= title='10 페이지'>10</a><a href=?tbl=board_comm_program&page=11&page_num=15&select_srch=&term1=&m=&c=><img src='/v2/img/ic_page_next.png' alt='다음' style='margin-top:10px;'></a>						
+						</div>
+<div style="clear:both;">
+<!-- 글쓰기 버튼 -->
+											<div class="bu_area" style="text-align:right; margin-top:-10%">
+						
+						
+										
+						
+							&nbsp;&nbsp;&nbsp;&nbsp;
+                            <div class='btnList txt_right'><span class='btnBc blue'>
+                                <a href='board_modify.php?tbl=board_comm_program&page=1&page_num=15&m=&c='>글쓰기</a></span>
+                            </div>					</div>
+					<!--  글쓰기 끝  -->
+					</div>
+					<div style="clear:both;">
+			</div>
+			<!-- 검색 -->
+					<div class="boadSearchA">
+								<form name='frm_srch' action='' method='get'>
+									<input type="hidden" name="tbl" value="board_comm_program"><input type="hidden" name="c" value="">
+									<label for="se"></label>
+									<div class="searchForm">
+									<select name="select_srch" title="검색조건" id="se">
+																			<option value="_subject" >제목</option>
+										<option value="_memo" >내용</option>
+										<option value="_subject_memo" >제목+내용</option>
+										<option value="_name" >작성자</option>
+																		</select>
+									<input class="serInput" type="text" name="term1" maxlength="30" title="검색어를 입력하세요"><input class="btn" type="submit" value="검색">
+									<!-- <input name="term1" type="text" maxlength="30" title="검색어" style="width:150px;" class="txt" value=""/> -->
+									<!-- <input type="image" src="/v2/img/btn_search.gif" alt="검색" align="absmiddle" style="border:none;"> -->
+									</div>
+								</form>
+						</div>
+					<!-- //검색 -->
+					
+			</div>
+			</div>
+			</div>	</div>	
+			<!-- //container -->
+				<!-- footer -->
+				
+			
+			<footer id="footer">
+					
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+<style>
+@media screen and (min-width: 1000px) {
+	.footsitemove {
+		display: none;
+	}
+}
+::placeholder {
+    text-align: center;
+    color: white;
+  }
+ input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    background-color: #f00;
+    border-radius: 5px;
+  }
+</style>
+
+
+<body>
+	<div style="display: flex; justify-content: center;">
+    <div style="width: 63%; text-align: center; margin-top: 1%; background-color: white;">
+        <form id="newslettersubmit" action="/v2/modules/news/newsletter.php" method="POST" target="popupwindow">
+            <div style="margin-top: 20px;">
+                <span style="font-size: 20px; font-weight: bolder;">뉴스레터 신청</span>
+                            </div>
+            <div>
+                <span style="font-size: 18px;">실로암의 다양한 소식을 받아보세요!</span>
+            </div>
+            <div style="margin-bottom: 10px;">
+                <input type="text" id="name" name="name" placeholder="이름을 입력해주세요." style="font-weight: lighter; background-color: gray; color: white; width: 150px; font-size: 14px;">
+                <input type="text" id="email" name="email" placeholder="이메일을 입력해주세요." style="font-weight: lighter; background-color: gray; color: white; width: 160px; font-size: 14px;">
+                <select name="email2" id="email2" style="font-weight: lighter; background-color: gray; color: white; height: 40px;">
+                	<option value="@naver.com">@naver.com</option>
+                	<option value="@gmail.com">@hanmail.com</option>
+                	<option value="@nate.com">@nate.com</option>
+                	<option value="@gmail.com">@gmail.com</option>
+                	<option value="@daum.net">@daum.net</option>
+                	<option value="">직접입력</option>
+                </select>
+                <input type="checkbox" name="agree" value="1" onclick="openImagePopup('/v2/modules/news/news_img.php');"><span style="font-size: 15px; font-weight: normal;">개인정보 수집 및 이용동의<a href="#" onclick="openImagePopup('/v2/modules/news/news_img.php'); return false;">[보기]</a></span>
+                <div style="display: inline-block;">
+                    <p style="font-weight: normal; color: #393A3C; font-size: 16px;"><a href="/v2/modules/board/board.php?tbl=board_comm_newsletter&m=03">뉴스레터 보러가기 ▶</a></p>
+                    <button type="submit" class="btn_news_subscribe" style="background: #393A3C; color: white; padding: 5px 35px; border-radius: 5px;">뉴스레터<br>구독신청</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    function openImagePopup(url) {
+        window.open(url, "Image Popup", "width=550,height=600,location=no");
+    }
+
+    document.getElementById('newslettersubmit').onsubmit = function() {
+        var name = document.getElementById('name').value;
+        var email = document.getElementById('email').value;
+        if (name === '' || email === '') {
+            alert('이름과 이메일 주소를 모두 기입해주세요.');
+            return false;
+        }
+        window.open('', 'popupwindow', 'width=420,height=180,scrollbars=no,resizable=no');
+        return true;
+    };
+</script>
+	<div class="footWrap">
+	<div class="f_logo">
+			<img src="/v2/img/flogo.png" alt="실로암시각장애인복지관">
+	</div>
+	
+		<div class="fFamily" style="margin-top: -30px; margin-right: -4px; font-size: 15px;">
+			<!-- <button type="button" >패밀리사이트</button> -->
+			<br />
+								<form name="select" method='post'
+				onsubmit="return checkMove(this.movepage)">
+				<select name='movepage'
+					style="width: 75%; font-weight: lighter; background-color: gray; color: white">
+					<option value="#">유관사이트 누리집</option>
+					<option value="http://www.silwel.org/silwelfare_new/index.php">실로암시각장애인복지회</option>
+					<option value="http://musicbraille.org/2015/">실로암시각장애인음악재활센터</option>
+					<option value="https://blog.naver.com/sullivansil">설리번학습지원센터</option>
+					<option value="http://blog.naver.com/silweldb/">실로암시청각장애인학습지원센터</option>
+					<option value="http://blog.naver.com/siloamdaycare">실로암행복누리(주간이용시설)</option>
+					<option value="https://blog.naver.com/silcenter810">실로암장애인자립생활센터</option>
+					<option value="http://www.silwelnh.or.kr/">실로암효명의집</option>
+					<option value="http://www.silintl.or.kr">실로암인터내셔널</option>
+					<option value="http://oh-gukak.kr/">관현맹인전통예술단</option>
+					<option value="http://siloam-massage.com/">실로암헬스케어센터</option>
+<!-- 					<option value="http://www.silintl.or.kr">실로암인터내셔널</option> -->
+					<option value="http://insik.siledu.org/" >실로암장애인식개선교육센터</option>
+					<option value="http://www.eyefree.org">실로암e도서관 아이프리</option>
+					<option value="https://www.sillib.org">실로암포네</option>
+<!-- 					<option value="http://blog.naver.com/siloam_intlwel">국제장애인지원센터</option> -->
+					<option value="https://tactilesiloam.oopy.io/" >Tactile Siloam</option>
+					<option value="http://www.siloambraille.co.kr/sub/braille/">실로암점자선거공보물</option>
+				</select> <input type='submit' value='이동'
+					class='btn btn-primary btn-fw'
+					style="font-weight: lighter; height: 36px; background-color: gray; color: white"><br/><br/></input>
+			</form>
+			<script type="text/javascript">
+							function move(obj){
+								window.open(obj.options[obj.selectedIndex].value);
+							}
+            </script>
+        				        				
+        				
+        				        					
+	</div>
+		
+		<ul class="foot_menu">
+			<li><a href="/v2/modules/board/board.php?tbl=board_sil_apply">인재채용</a></li>
+			<li><a href="/v2/modules/support/support.php">후원문의</a></li>
+			<li><a href="/v2/modules/siteinfo/view.php">뷰어프로그램다운</a></li>
+			<li><a href="/v2/modules/siteinfo/email.php">이메일무단수집거부</a></li>
+			<li><a href="/v2/modules/siteinfo/privacy.php">개인정보취급방침</a></li>
+		</ul>
+		<address>서울특별시 관악구 남부순환로 1717 (08757) / Tel : (02)880-0500 / Fax :
+			(02)887-1120 / E-mail : siloamsent@naver.com</address>
+		<small>Copyright @ 2019 실로암시각장애인복지관 All right reserved.</small>
+	</div>
+
+</body>
+</html>			</footer>
+			
+			<!-- //footer -->
+			
+	</body>
+
+</html>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.progress-change').forEach(link => {
+    link.addEventListener('click', function (e) {
+      e.preventDefault(); // 기본 링크 이동 방지
+      window.open(this.href, '', 'width=430,height=500');
+    });
+  });
+});
+
+
+</script>

@@ -1,0 +1,17 @@
+# AWS SAM 로컬 산출물·개인 설정
+aws/.aws-sam/
+aws/samconfig.toml
+aws/out.json
+
+# OS
+.DS_Store
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# 로컬 QC 산출물(스크린샷)
+qc/
+
+# Node 의존성(사용 안 함)
+node_modules/

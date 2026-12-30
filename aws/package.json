@@ -1,0 +1,17 @@
+{
+  "name": "neulpum-dongnae-aws",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "늘품동네 통합 MVP — AWS SAM (DynamoDB + HTTP API + 수집 Lambda 2종). 외부 npm 의존성 없음(Lambda nodejs24.x 기본 런타임 SDK만 사용).",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "validate": "sam validate --lint --region ap-northeast-2 && cfn-lint template.yaml",
+    "collect:kidscafe:dry": "node src/collect-kidscafe.mjs --dry-run",
+    "collect:welfare:dry": "node src/collect-welfare.mjs --dry-run",
+    "recheck:heukseok": "node src/collect-welfare.mjs --dry-run --recheck=heukseok"
+  }
+}

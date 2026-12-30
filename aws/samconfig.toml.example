@@ -1,0 +1,16 @@
+# 늘품동네 SAM 배포 설정 예시 — 복사해서 samconfig.toml로 사용
+#   cp samconfig.toml.example samconfig.toml
+#   sam deploy
+version = 0.1
+
+[default.global.parameters]
+stack_name = "neulpum-dongnae"
+region = "ap-northeast-2"          # 서울 리전(국내 IP) — 흑석 hswelfare.kr 재검증을 위해 필수
+
+[default.deploy.parameters]
+capabilities = "CAPABILITY_IAM"
+resolve_s3 = true
+confirm_changeset = true
+s3_prefix = "neulpum-dongnae"
+parameter_overrides = "AllowedOrigin=*"
+tags = "project=neulpum-dongnae app=neulpum-dongnae"
