@@ -1,0 +1,2422 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-30T10:13:57+09:00",
+ "snapshotAt": "2026-12-29T00:52:00+09:00",
+ "snapshotNote": "실측 2026-12-29 00:30~01:00 KST · 우리동네키움포털 예약 캘린더(ND_selectResveTmeList.do) 조회 기준",
+ "source": "서울형 키즈카페·공공데이터 실측 PoC (동작 18·관악 7 = 25곳)",
+ "basePoint": "상도역",
+ "dates": [
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31"
+ ],
+ "count": 25,
+ "openNotice": "매주 화요일 11:00에 다음 주 예약이 열립니다",
+ "dateTotals": {
+  "2026-12-29": 611,
+  "2026-12-30": 684,
+  "2026-12-31": 775
+ },
+ "dateOpenCounts": {
+  "2026-12-29": 20,
+  "2026-12-30": 21,
+  "2026-12-31": 22
+ },
+ "items": [
+  {
+   "fcltyId": "DJ241202",
+   "name": "서울형 키즈카페 동작구 상도2동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 양녕로 220 101동 캐슬프라자 지하1층 (상도동 904)",
+   "lat": 37.501466682334815,
+   "lng": 126.94606679845513,
+   "distKm": 0.23,
+   "phone": "070-7163-1466",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 28 명 단체 28 명",
+   "openDays": "화~일",
+   "closedDays": "월, 법정공휴일, 대체공휴일 및 근로자의날 (단, 어린이날은 운영)",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:10~11:00",
+    "2회차 13:30~15:30",
+    "2회차 11:10~13:00",
+    "3회차 16:00~18:00",
+    "3회차 14:10~16:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241202&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ241202&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241202&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 11,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 3
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 8
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 35,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 17
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 37,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 19
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 18
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ241204",
+   "name": "서울형 키즈카페 동작구 상도1동2호점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 매봉로 1 김영삼도서관 1층 (상도1동)",
+   "lat": 37.50541,
+   "lng": 126.94993,
+   "distKm": 0.34,
+   "phone": "070-7163-1478",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 15 명 단체 25 명",
+   "openDays": "화~일",
+   "closedDays": "월",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:00~10:50",
+    "2회차 11:00~12:50",
+    "2회차 13:30~15:30",
+    "3회차 13:00~14:50",
+    "3회차 16:00~18:00",
+    "4회차 15:00~16:50"
+   ],
+   "feeText": "이용료 · 놀이체험실 이용: 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 돌봄서비스 돌봄료 : 2,000원(감면혜택 없음, 이용료 별도) · 결제 방법 : 현장결제 (카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241204&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ241204&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241204&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 30,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 9
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 11
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 10
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 27,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 13
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 42,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 13
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ241201",
+   "name": "서울형 키즈카페 동작구 상도1동 1호점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 상도로47아길 44-1 1층 (상도동)",
+   "lat": 37.50424,
+   "lng": 126.95348,
+   "distKm": 0.51,
+   "phone": "070-7163-1464",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 7 명 단체 14 명",
+   "openDays": "월~금",
+   "closedDays": "토,일,공휴일",
+   "hours": [
+    "1회차 09:50~11:50",
+    "2회차 13:30~15:30",
+    "3회차 16:00~18:00"
+   ],
+   "feeText": "이용료 - 놀이체험실 이용: 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) - 결제 방법 : 현장결제 (카드 또는 계좌이체) - 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241201&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ241201&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241201&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 21,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 7
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 7
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 7
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 14,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 7
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 7
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 21,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 7
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 7
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ240701",
+   "name": "서울형 키즈카페 동작구 상도4동 1호점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 성대로 180 상도어울마당 2층 (상도동)",
+   "lat": 37.49926,
+   "lng": 126.94037,
+   "distKm": 0.78,
+   "phone": "070-7163-1477",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 14 명 단체 20 명",
+   "openDays": "월~토요일",
+   "closedDays": "일, 공휴일",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:10~11:00",
+    "2회차 11:10~13:00",
+    "2회차 13:30~15:30",
+    "3회차 14:10~16:00",
+    "3회차 16:00~18:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ240701&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ240701&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ240701&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 34,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 8
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 13
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 13
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 42,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 14
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 28,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 14
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ260401",
+   "name": "서울형 키즈카페 동작구 노량진2동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 장승배기로20길 46-3 1층 (송학대교회 교육관)",
+   "lat": 37.50935,
+   "lng": 126.94224,
+   "distKm": 0.89,
+   "phone": "070-7163-1481",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 18 명 단체 18 명",
+   "openDays": "월~토요일",
+   "closedDays": "일, 공휴일",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:10~11:00",
+    "2회차 11:10~13:00",
+    "2회차 13:30~15:30",
+    "3회차 14:10~16:00",
+    "3회차 16:00~18:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260401&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ260401&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260401&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 23,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 10
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 13
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 31,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 15
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 16
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 49,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 16
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ241004",
+   "name": "서울형 키즈카페 동작구 상도4동 2호점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 성대로16길 21 (상도동) 연꽃어린이집 건물 내 3층",
+   "lat": 37.49762,
+   "lng": 126.93732,
+   "distKm": 1.1,
+   "phone": "070-7163-1465",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 10 명 단체 15 명",
+   "openDays": "화~토",
+   "closedDays": "월, 공휴일, 대체공휴일 및 근로자의날 (단, 어린이날은 운영)",
+   "hours": [
+    "1회차 09:50~11:50",
+    "2회차 13:30~15:30",
+    "3회차 16:00~18:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 (1) 개인 : 영유아 1인당 2,000원(보호자 무료) (2) 단체 : 영유아 1인당 1,000원(인솔자 무료) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241004&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ241004&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241004&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 24,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 15
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 9
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 39,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 15
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 10
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 23,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 15
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ241006",
+   "name": "서울형 키즈카페 동작구 흑석동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 서달로 129 까망돌도서관 1층 (흑석동)",
+   "lat": 37.50512,
+   "lng": 126.96061,
+   "distKm": 1.14,
+   "phone": "070-7163-1468",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 14 명 단체 20 명",
+   "openDays": "화~일",
+   "closedDays": "월요일, 법정공휴일, 대체공휴일 및 근로자의날",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:00~10:50",
+    "2회차 11:00~12:50",
+    "2회차 13:30~15:30",
+    "3회차 13:00~14:50",
+    "3회차 16:00~18:00",
+    "4회차 15:00~16:50"
+   ],
+   "feeText": "이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 돌봄서비스 돌봄료 : 2,000원(감면혜택 없음, 이용료 별도) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241006&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ241006&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241006&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 20,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 2
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 8
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 10
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 20,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 9
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 11
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 31,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 10
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 9
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 12
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ260901",
+   "name": "서울형 키즈카페 동작구 노량진1동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 노량진로32길 62 2층 (본동)",
+   "lat": 37.51149,
+   "lng": 126.95688,
+   "distKm": 1.24,
+   "phone": "070-7163-1483",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 20 명 단체 20 명",
+   "openDays": "화~일",
+   "closedDays": "월, 공휴일, 대체공휴일 및 근로자의 날",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:10~11:00",
+    "2회차 11:10~13:00",
+    "2회차 13:30~15:30",
+    "3회차 14:10~16:00",
+    "3회차 16:00~18:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260901&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ260901&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260901&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 52,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 20
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 56,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 20
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 55,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 17
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 20
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 18
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ221102",
+   "name": "서울형 키즈카페 동작구 상도3동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 상도로15가길 16 가온어린이집 3층 서울형키즈카페 (상도동)",
+   "lat": 37.50199,
+   "lng": 126.93237,
+   "distKm": 1.38,
+   "phone": "070-7163-1474",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 14 명 단체 20 명",
+   "openDays": "화~일",
+   "closedDays": "월요일, 근로자의날, 명절 및 공휴일",
+   "hours": [
+    "1회차 09:50~11:50",
+    "2회차 13:30~15:30",
+    "3회차 16:00~18:00"
+   ],
+   "feeText": "이용료 - 놀이체험실 이용: 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) - 결제 방법 : 현장결제 (카드 또는 계좌이체) - 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ221102&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ221102&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ221102&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 40,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 13
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 13
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 38,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 11
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 13
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 14
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 42,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 14
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "GA250401",
+   "name": "서울형 키즈카페 관악구 은천동점",
+   "gu": "관악구",
+   "address": "서울특별시 관악구 국회단지4길 32 3층 서울형키즈카페 관악구 은천동점 (봉천동)",
+   "lat": 37.48701961053774,
+   "lng": 126.94161054882855,
+   "distKm": 1.84,
+   "phone": "02-875-2883",
+   "ageText": "0 ~ 2세",
+   "ageRaw": "0 ~ 2세 (연나이 기준) 2026년생 ~ 2024년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 2,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 6 명 단체 6 명",
+   "openDays": "화~일",
+   "closedDays": "월",
+   "hours": [
+    "1회차 10:30~12:00",
+    "2회차 13:30~15:00",
+    "3회차 15:30~17:00"
+   ],
+   "feeText": "이용료 아동 2,000원, 보호자 1,000원 ▶결제방법 현장 카드결제 또는 서울페이 현금결제, 계좌이체 불가 ▶KT할인 또는 서울형키즈카페머니 사용 불가하오니 이용에 참고 부탁드립니다. ▶ 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA250401&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=GA250401&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA250401&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "full",
+     "remaining": 0,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "full",
+     "remaining": 0,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "full",
+     "remaining": 0,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "GA241203",
+   "name": "서울형 키즈카페 관악구 보라매동점",
+   "gu": "관악구",
+   "address": "서울특별시 관악구 봉천로23길 6 3층 (봉천동)",
+   "lat": 37.48673,
+   "lng": 126.93546,
+   "distKm": 2.1,
+   "phone": "02-877-2834",
+   "ageText": "0 ~ 7세",
+   "ageRaw": "0 ~ 7세 (연나이 기준) 2026년생 ~ 2019년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 7,
+   "ageBands": [
+    "0-6",
+    "elem"
+   ],
+   "capacity": "개인 6 명 단체 10 명",
+   "openDays": "화~일",
+   "closedDays": "월, 공휴일, 근로자의날",
+   "hours": [],
+   "feeText": "이용료 아동 2,000원, 보호자 1,000원 ▶결제방법 현장 카드결제 또는 서울페이 입장료 할인 - 필수서류 : 본인 신분증, 아래 증빙서류 대상자 입장료 증빙서류 「국민기초생활 보장법」에 따른 수급자 0원 국민기초생활수급자 증명서 「국가유공자 등 예우 및 지원에 관한 법률」에 따른 국가유공자, 그 유족 또는 가족 국가",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA241203&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=GA241203&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA241203&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 10,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 10
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "full",
+     "remaining": 0,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 10,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 10
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ230901",
+   "name": "서울형 키즈카페 시립 1호점",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 노량진로 10 서울가족플라자 지하2층 (대방동)",
+   "lat": 37.51245,
+   "lng": 126.92731,
+   "distKm": 2.12,
+   "phone": "02-824-0614",
+   "ageText": "4 ~ 10세",
+   "ageRaw": "4 ~ 10세 (연나이 기준) 2022년생 ~ 2016년생 (2026년도 기준)",
+   "ageMin": 4,
+   "ageMax": 10,
+   "ageBands": [
+    "0-6",
+    "elem"
+   ],
+   "capacity": "개인 33 명 단체 33 명",
+   "openDays": "화~일",
+   "closedDays": "월, 명절 및 공휴일, 근로자의 날",
+   "hours": [
+    "1회차 09:40~11:40",
+    "1회차 09:30~11:30",
+    "2회차 13:20~15:20",
+    "2회차 11:30~13:30",
+    "3회차 14:00~16:00",
+    "3회차 16:00~18:00",
+    "4회차 16:00~18:00",
+    "5회차 18:00~20:00"
+   ],
+   "feeText": "이용료 - (개인) 아동 1명당 5,000원(보호자 무료, 입장 시 아동1인당 보호자 1인, 보호자가 임산부 또는 장애아의 보호자인 경우 2인 허용 ) - (단체) 아동 1명당 5,000원(인솔자 무료, 다둥이 등 혜택 개인과 동일) - 결제방법: 접수 후 카드결제, 계좌이체, 서울페이 가능 (현금결제 불가) - 신청방법 : 온라인 예약 시 놀이돌봄서비스 신청 - 이용요금 : 2,000원 ※…",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ230901&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ230901&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ230901&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 5,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 1
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "공용",
+       "remaining": 4
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 2,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "공용",
+       "remaining": 2
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 15,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "공용",
+       "remaining": 15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ260602",
+   "name": "서울형 키즈카페 시립 서울가족플라자점",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 노량진로 10 1층 (대방동)",
+   "lat": 37.51245,
+   "lng": 126.92731,
+   "distKm": 2.12,
+   "phone": "02-3280-0124",
+   "ageText": "5 ~ 12세",
+   "ageRaw": "5 ~ 12세 (연나이 기준) 2021년생 ~ 2014년생 (2026년도 기준)",
+   "ageMin": 5,
+   "ageMax": 12,
+   "ageBands": [
+    "0-6",
+    "elem"
+   ],
+   "capacity": "개인 15 명 단체 15 명",
+   "openDays": "화~일",
+   "closedDays": "월, 명절 및 공휴일, 근로자의 날",
+   "hours": [
+    "1회차 09:40~11:40",
+    "1회차 09:30~11:30",
+    "2회차 13:20~15:20",
+    "2회차 11:30~13:30",
+    "3회차 14:00~16:00",
+    "3회차 16:00~18:00",
+    "4회차 16:00~18:00",
+    "5회차 18:00~20:00"
+   ],
+   "feeText": "이용료 - (개인) 아동 1명당 5,000원(보호자 무료, 입장 시 아동1인당 보호자 1인, 보호자가 임산부 또는 장애아의 보호자인 경우 2인 허용 ) - (단체) 아동 1명당 5,000원(인솔자 무료, 다둥이 등 혜택 개인과 동일-해당아동 등본 등 감면서류 지참) - 결제방법: 접수 후 카드결제, 계좌이체, 서울페이 가능 (현금결제 불가) - 단체 고유번호증 지참",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260602&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ260602&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260602&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": false,
+     "status": "no_slots",
+     "remaining": 0,
+     "slots": []
+    },
+    "2026-12-30": {
+     "available": false,
+     "status": "no_slots",
+     "remaining": 0,
+     "slots": []
+    },
+    "2026-12-31": {
+     "available": false,
+     "status": "no_slots",
+     "remaining": 0,
+     "slots": []
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ241203",
+   "name": "서울형 키즈카페 동작구 사당3동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 사당로23길 254 별관 지하 1층 (사당동)",
+   "lat": 37.49279,
+   "lng": 126.96856,
+   "distKm": 2.13,
+   "phone": "070-7163-1463",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 19 명 단체 30 명",
+   "openDays": "월~토",
+   "closedDays": "일, 공휴일, 대체공휴일 및 근로자의날 (단, 어린이날은 운영)",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:10~11:00",
+    "2회차 13:30~15:30",
+    "2회차 11:10~13:00",
+    "3회차 16:00~18:00",
+    "3회차 14:10~16:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 돌봄서비스 돌봄료 : 2,000원(감면혜택 없음, 회차이용료 별도) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241203&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ241203&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241203&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 56,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 19
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 19
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 55,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 19
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 55,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 19
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 19
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 17
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ260205",
+   "name": "서울형 키즈카페 동작구 신대방2동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 여의대방로24길 76 5층(신대방2동 주민센터) (신대방동)",
+   "lat": 37.49842,
+   "lng": 126.92454,
+   "distKm": 2.13,
+   "phone": "070-7163-1460",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 25 명 단체 25 명",
+   "openDays": "화~일요일",
+   "closedDays": "월, 공휴일, 대체공휴일 및 근로자의날",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:10~11:00",
+    "2회차 11:10~13:00",
+    "2회차 13:30~15:30",
+    "3회차 14:10~16:00",
+    "3회차 16:00~18:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260205&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ260205&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260205&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 45,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 23
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 22
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 44,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 23
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 21
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 68,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 20
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 25
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 23
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ230701",
+   "name": "서울형 키즈카페 동작구 대방동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 여의대방로36길 11 4층 (대방동)",
+   "lat": 37.50462,
+   "lng": 126.92299,
+   "distKm": 2.22,
+   "phone": "02-823-4587",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 23 명 단체 23 명",
+   "openDays": "화~일",
+   "closedDays": "월요일, 명절 및 공휴일, 근로자의 날",
+   "hours": [
+    "2회차 13:30~15:30",
+    "3회차 16:00~18:00"
+   ],
+   "feeText": "이용료 - 놀이체험실 이용: 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) - 결제 방법 : 현장결제 (카드 또는 계좌이체) - 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ230701&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ230701&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ230701&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 41,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 20
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 21
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 42,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 20
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 22
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 66,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 22
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 22
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 22
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "GA250301",
+   "name": "서울형 키즈카페 관악구 행운동점",
+   "gu": "관악구",
+   "address": "서울특별시 관악구 행운1마길 29 2층 (봉천동)",
+   "lat": 37.48270656732048,
+   "lng": 126.95514468509354,
+   "distKm": 2.32,
+   "phone": "02-2039-8574",
+   "ageText": "3 ~ 7세",
+   "ageRaw": "3 ~ 7세 (연나이 기준) 2023년생 ~ 2019년생 (2026년도 기준)",
+   "ageMin": 3,
+   "ageMax": 7,
+   "ageBands": [
+    "0-6",
+    "elem"
+   ],
+   "capacity": "개인 25 명 단체 40 명",
+   "openDays": "월요일~토요일",
+   "closedDays": "일요일, 근로자의 날, 명절 및 법정 공휴일 (어린이날 예외)",
+   "hours": [],
+   "feeText": "이용료 개인: 아동 2,000원, 보호자 1,000원 / 단체: 아동 2,000원, 인솔교사 무료 (아동 5인 이상 예약 시 단체로 봄) ▶결제방법 현장결제 (현장에서 카드 또는 계좌이체, 서울페이)",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA250301&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=GA250301&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA250301&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 37,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 14
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 23
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 62,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 24
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 20
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 52,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 10
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 17
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ250901",
+   "name": "서울형 키즈카페 시립 보라매공원점",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 여의대방로20길 33 1층 (신대방동)",
+   "lat": 37.49487,
+   "lng": 126.91949,
+   "distKm": 2.67,
+   "phone": "02-831-7220",
+   "ageText": "3 ~ 9세",
+   "ageRaw": "3 ~ 9세 (연나이 기준) 2023년생 ~ 2017년생 (2026년도 기준)",
+   "ageMin": 3,
+   "ageMax": 9,
+   "ageBands": [
+    "0-6",
+    "elem"
+   ],
+   "capacity": "개인 27 명 단체 27 명",
+   "openDays": "화~일",
+   "closedDays": "월요일, 명절 및 법정공휴일, 대체휴무일, 노동절",
+   "hours": [
+    "1회차 09:40~11:40",
+    "1회차 09:30~11:30",
+    "2회차 13:20~15:20",
+    "2회차 11:30~13:30",
+    "3회차 14:00~16:00",
+    "3회차 16:00~18:00",
+    "4회차 16:00~18:00",
+    "5회차 18:00~20:00"
+   ],
+   "feeText": "이용료 면제 - 아동 1인 5,000원 (인솔자 무료) - 감면 서류 지참 시 이용료 면제 [돌봄서비스 : 보호자가 긴급한 사유로 인하여 아동의 돌봄 공백이 불가피한 경우 이용 가능한 일시적 관찰돌봄 서비스] ※ 아동의 놀이활동을 관찰하고 위험요인 발견 시 개입하여 안전사고를 예방하는 수준의 돌봄 진행 - 36개월 이상 스스로 배변 처리가 가능한 아동만 가능 - 주말은 놀이돌봄서비스 이용 불…",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ250901&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ250901&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ250901&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 55,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 20
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 13
+      },
+      {
+       "round": 3,
+       "type": "공용",
+       "remaining": 22
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 70,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 26
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 22
+      },
+      {
+       "round": 3,
+       "type": "공용",
+       "remaining": 22
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 39,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 5
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 13
+      },
+      {
+       "round": 3,
+       "type": "공용",
+       "remaining": 21
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ251003",
+   "name": "서울형 키즈카페 동작구 사당2동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 동작대로29길 63-26 2층 (사당동)",
+   "lat": 37.48838,
+   "lng": 126.97758,
+   "distKm": 3.06,
+   "phone": "070-7163-1480",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 18 명 단체 25 명",
+   "openDays": "화~일요일",
+   "closedDays": "월, 공휴일, 대체공휴일 및 근로자의날",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:10~11:00",
+    "2회차 11:10~13:00",
+    "2회차 13:30~15:30",
+    "3회차 14:10~16:00",
+    "3회차 16:00~18:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ251003&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ251003&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ251003&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 45,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 12
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 16
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 17
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 35,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 18
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 17
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 50,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 17
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 17
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 16
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "GA251101",
+   "name": "서울형 키즈카페 관악구 신사동점",
+   "gu": "관악구",
+   "address": "서울특별시 관악구 남부순환로 1491 1층 (신림동)",
+   "lat": 37.48245324221631,
+   "lng": 126.91644162198848,
+   "distKm": 3.59,
+   "phone": "02-867-2837",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 15 명 단체 30 명",
+   "openDays": "화~일",
+   "closedDays": "월, 공휴일, 근로자의 날 (단, 어린이 날은 정상운영)",
+   "hours": [],
+   "feeText": "이용료 [개인] 영유아 2,000원 / 보호자 1,000원 [단체] 영유아 2,000원(영유아 10인 이상 30% 할인) / 인솔교사 무료, 수업보조 보호자 2~3명까지 무료 [결제방법] 현장 카드결제 또는 서울페이 가능(현금결제 불가) ★KT할인 또는 서울형키즈카페머니 사용 불가하오니 이용에 참고 부탁드립니다. ★ 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA251101&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=GA251101&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA251101&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "full",
+     "remaining": 0,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 2,
+     "slots": [
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 2
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 8,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 7
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ241008",
+   "name": "서울형 키즈카페 동작구 신대방1동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 신대방11길 24 1층 (신대방동)",
+   "lat": 37.48881,
+   "lng": 126.9084,
+   "distKm": 3.82,
+   "phone": "02-849-9760",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 8 명 단체 10 명",
+   "openDays": "화~토",
+   "closedDays": "월",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:10~11:00",
+    "2회차 13:30~15:30",
+    "2회차 11:10~13:00",
+    "3회차 16:00~18:00",
+    "3회차 14:10~16:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료), 단체 1인 1,000원(인솔자 무료) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241008&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ241008&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241008&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 24,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 9
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 8
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 7
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 23,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 9
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 6
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 8
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 27,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 9
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 10
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "DJ260201",
+   "name": "서울형 키즈카페 동작구 사당1동점(동작키즈카페)",
+   "gu": "동작구",
+   "address": "서울특별시 동작구 남부순환로 2081 3층 (사당어르신종합복지관) (사당동)",
+   "lat": 37.47704,
+   "lng": 126.97984,
+   "distKm": 4.01,
+   "phone": "02-583-4569",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 15 명 단체 15 명",
+   "openDays": "화~일요일",
+   "closedDays": "월, 공휴일, 대체공휴일",
+   "hours": [
+    "1회차 09:50~11:50",
+    "1회차 09:10~11:00",
+    "2회차 11:10~13:00",
+    "2회차 13:30~15:30",
+    "3회차 14:10~16:00",
+    "3회차 16:00~18:00",
+    "4회차 16:10~18:00"
+   ],
+   "feeText": "이용료 이용료 · 놀이체험실 이용 : 개인 1인 2,000원(보호자 무료) / 단체 1인 1,000원(인솔자 무료) · 결제 방법 : 현장결제(카드 또는 계좌이체) · 이용료 감면은",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260201&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=DJ260201&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260201&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 29,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 9
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 9
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 11
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 30,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 7
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 8
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 15
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 37,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 12
+      },
+      {
+       "round": 2,
+       "type": "공용",
+       "remaining": 12
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 13
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "GA240101",
+   "name": "서울형 키즈카페 관악구 난곡동점",
+   "gu": "관악구",
+   "address": "서울특별시 관악구 난곡로24가길 53 2층 (신림동)",
+   "lat": 37.46941,
+   "lng": 126.92355,
+   "distKm": 4.29,
+   "phone": "02-867-2846",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 7 명 단체 10 명",
+   "openDays": "화~일",
+   "closedDays": "월요일. 공휴일, 근로자의날",
+   "hours": [
+    "1회차 09:30~11:30",
+    "2회차 13:00~15:00",
+    "3회차 15:30~17:30"
+   ],
+   "feeText": "이용료 아동 2,000원, 보호자 1,000원 ▶결제방법 현장 카드결제 또는 서울페이 입장료 할인 - 필수서류 : 본인 신분증, 아래 증빙서류 입장료 할인(대상자, 입장료, 증빙서류) 제공 대상자 입장료 증빙서류 「국민기초생활 보장법」에 따른 수급자 0원 국민기초생활수급자 증명서 「국가유공자 등 예우 및 지원에 관한 법률",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA240101&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=GA240101&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA240101&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "full",
+     "remaining": 0,
+     "slots": [
+      {
+       "round": 1,
+       "type": "공용",
+       "remaining": 0
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 10,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 9
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 1
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 10,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 10
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "GA241201",
+   "name": "서울형 키즈카페 관악구 난향동점",
+   "gu": "관악구",
+   "address": "서울특별시 관악구 난곡로9길 29-2 난향경로당 3층 (신림동)",
+   "lat": 37.464,
+   "lng": 126.91815,
+   "distKm": 5.05,
+   "phone": "02-867-2856",
+   "ageText": "2 ~ 6세",
+   "ageRaw": "2 ~ 6세 (연나이 기준) 2024년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 2,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 6 명 단체 10 명",
+   "openDays": "화~일",
+   "closedDays": "월요일, 법정공휴일, 근로자의날",
+   "hours": [
+    "2회차 13:00~15:00",
+    "3회차 15:30~17:30"
+   ],
+   "feeText": "이용료 아동 2,000원, 보호자 1,000원 ▶결제방법 현장 카드결제 또는 서울페이 입장료 할인 - 필수서류 : 본인 신분증, 아래 증빙서류 대상자 입장료 증빙서류 「국민기초생활 보장법」에 따른 수급자 0원 국민기초생활수급자 증명서 「국가유공자 등 예우 및 지원에 관한 법률」에 따른 국가유공자, 그 유족 또는 가족 국가",
+   "reserveUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA241201&q_fcltyStle=2001",
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=GA241201&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA241201&q_fcltyStle=2001",
+   "oa21716Present": true,
+   "availability": {
+    "2026-12-29": {
+     "available": true,
+     "status": "open",
+     "remaining": 9,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 8
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 1
+      }
+     ]
+    },
+    "2026-12-30": {
+     "available": true,
+     "status": "open",
+     "remaining": 7,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 7
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    },
+    "2026-12-31": {
+     "available": true,
+     "status": "open",
+     "remaining": 10,
+     "slots": [
+      {
+       "round": 1,
+       "type": "단체",
+       "remaining": 10
+      },
+      {
+       "round": 2,
+       "type": "개인",
+       "remaining": 0
+      },
+      {
+       "round": 3,
+       "type": "개인",
+       "remaining": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fcltyId": "GA261101",
+   "name": "서울형 키즈카페 관악구 성현동점",
+   "gu": "관악구",
+   "address": "서울특별시 관악구 구암5길 28 서울형 키즈카페 성현동점 1층",
+   "lat": null,
+   "lng": null,
+   "distKm": null,
+   "phone": "02-875-2807",
+   "ageText": "0 ~ 6세",
+   "ageRaw": "0 ~ 6세 (연나이 기준) 2026년생 ~ 2020년생 (2026년도 기준)",
+   "ageMin": 0,
+   "ageMax": 6,
+   "ageBands": [
+    "0-6"
+   ],
+   "capacity": "개인 40 명 단체 50 명",
+   "openDays": "화~일",
+   "closedDays": "월, 공휴일, 근로자의날",
+   "hours": [
+    "1회차 09:30~11:30",
+    "2회차 13:00~15:00",
+    "3회차 15:30~17:30"
+   ],
+   "feeText": "이용료 [개인] 영유아 2,000원 / 보호자 1,000원 [단체] 영유아 2,000원(영유아 10인 이상 30% 할인) / 인솔교사 무료, 수업보조 보호자 2~3명까지 무료 [결제방법] 현장 카드결제 또는 서울페이 가능(현금결제 불가) ★KT할인 또는 서울형키즈카페머니 사용 불가하오니 이용에 참고 부탁드립니다. ★ 이용료 감면은",
+   "reserveUrl": null,
+   "detailUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeView.do?q_fcltyId=GA261101&q_fcltyStle=2001",
+   "calendarUrl": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA261101&q_fcltyStle=2001",
+   "oa21716Present": false,
+   "availability": {
+    "2026-12-29": {
+     "available": false,
+     "status": "no_data",
+     "remaining": null,
+     "slots": []
+    },
+    "2026-12-30": {
+     "available": false,
+     "status": "no_data",
+     "remaining": null,
+     "slots": []
+    },
+    "2026-12-31": {
+     "available": false,
+     "status": "no_data",
+     "remaining": null,
+     "slots": []
+    }
+   }
+  }
+ ]
+}

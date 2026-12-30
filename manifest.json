@@ -1,0 +1,18 @@
+{
+  "name": "늘품동네 — 동작·관악 복지관 모집 · 키즈카페 빈자리",
+  "short_name": "늘품동네",
+  "description": "동작·관악 복지관 모집 소식과 서울형 키즈카페 빈자리를 한 화면에서 보는 늘품동네 (실측 스냅샷 MVP)",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

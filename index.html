@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="동작·관악 복지관 모집 소식과 서울형 키즈카페 빈자리를 한 화면에서 보는 늘품동네 (실측 스냅샷 MVP)">
+  <title>늘품동네 — 복지관 모집 · 키즈카페 빈자리</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="늘품동네">
+  <link rel="preload" href="./assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">늘</span>
+          <div class="brand-text">
+            <h1>늘품동네</h1>
+            <p>동작·관악 복지관 모집 · 키즈카페 빈자리</p>
+          </div>
+        </div>
+      </div>
+      <div class="conn-badge" id="connBadge" role="status" aria-live="polite">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="connText">불러오는 중…</span>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="늘품동네 탭">
+        <button class="tab is-active" id="tab-kidscafe" role="tab" aria-selected="true" aria-controls="panel-kidscafe" data-tab="kidscafe" type="button">키즈카페 빈자리</button>
+        <button class="tab" id="tab-welfare" role="tab" aria-selected="false" aria-controls="panel-welfare" data-tab="welfare" type="button">복지관 모집</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- 탭 1 · 서울형 키즈카페 지금 빈자리 -->
+      <section class="panel" id="panel-kidscafe" role="tabpanel" aria-labelledby="tab-kidscafe">
+        <div class="callout" id="kcCallout">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="kcCalloutText">매주 화요일 11:00에 다음 주 예약이 열립니다</span>
+        </div>
+        <div class="filters" id="kcFilters" aria-label="키즈카페 필터"></div>
+        <p class="summary" id="kcSummary"></p>
+        <ul class="list" id="kcList"></ul>
+        <p class="fineprint" id="kcFineprint"></p>
+      </section>
+
+      <!-- 탭 2 · 동네 복지관 모집 -->
+      <section class="panel" id="panel-welfare" role="tabpanel" aria-labelledby="tab-welfare" hidden>
+        <div class="hero" id="wfHero"></div>
+        <div class="filters" id="wfFilters" aria-label="복지관 필터"></div>
+        <ul class="list" id="wfList"></ul>
+        <section class="static-note" id="wfStatic" aria-label="중앙사회복지관 정적 안내"></section>
+        <p class="fineprint" id="wfFineprint"></p>
+      </section>
+    </main>
+
+    <footer class="foot" id="foot"></footer>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
